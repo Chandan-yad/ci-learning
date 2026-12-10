@@ -33,3 +33,23 @@ artifacts/
 *.njsproj
 *.sln
 *.sw?
+
+# Compiled Java files
+*.class
+
+# Build outputs
+build/
+target/
+artifacts/
+*.jar
+*.war
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
